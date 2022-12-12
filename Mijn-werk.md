@@ -7,7 +7,7 @@ Als eerste hebben we gezamenlijk een interface inventory gemaakt. Hierbij hebben
 Ik heb het kopje _Afbeeldingen_ gedaan. Eigenlijk hebben we (heb ik) de ontwerpfase een beetje overgeslagen. Luuk had een opzetje gemaakt met een `header`, `main `en `footer`, opgemaakt met flex. Hierin bleek echter dat iedereen toch een andere indeling had gemaakt. Richting het einde van het project was het plan om elk kopje dezelfde lay-out te geven.
 
 ## Bouwen
-Het bouwen ging best voorspoedig. 
+Het bouwen ging best voorspoedig, aangezien de basis html er al was. Ik heb eigenlijk vooral de foto's via `img` toegevoegd. Ook heb ik ze een `alt` tekst gegeven. Voor de logo's heb ik nog de maten toegevoegd en welke kleuren er gebruikt worden. Voor het codevoorbeeld heb ik `<pre><code>` gebruikt. Vervolgens is dit opgemaakt met css.
 
 ## Integreren
 We hadden allemaal een eigen html en css bestand. Hierdoor ging het pushen heel makkelijk en hadden we geen merge conflicten. Uiteindelijk heeft Luuk er een one-page-bestand van gemaakt.
